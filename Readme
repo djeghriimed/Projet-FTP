@@ -1,0 +1,28 @@
+# Projet_FTp
+
+## Présentation
+
+Projet universitaire réalisé dans le cadre du TP de programmation système et réseau en L3 Informatique – parcours Informatique Generale à l'Université Grenoble Alpes (UGA).
+
+Ce projet consiste à développer et améliorer un serveur de fichiers inspiré du protocole FTP, à partir d'un code source initial fourni par l'Université Grenoble Alpes.
+
+Le travail porte notamment sur la communication client-serveur, le transfert de fichiers, la gestion des processus concurrents et la répartition de charge.
+
+Un rapport accompagne ce projet et présente les différentes étapes de réalisation ainsi que les choix techniques effectués.
+
+## Code source initial
+
+Le projet est basé sur le code fourni par l'Université Grenoble Alpes.
+
+## Authors
+
+- Djeghri Imed Eddine
+- Belaid Mohammed
+
+**Formation :** L3 Informatique   
+**Université :** Université Grenoble Alpes  
+**Année universitaire :** 2025-2026
+
+## Rapport
+dans le fichier cp_sr.pdf
+Le rapport du projet présente les différentes étapes du développement, les choix de conception et les tests réalisés.
